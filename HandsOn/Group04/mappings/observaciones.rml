@@ -3,16 +3,15 @@
 @prefix rr: <http://www.w3.org/ns/r2rml#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix ab: <http://smartcity.linkeddata.es/valencia-air-quality/ontology/AireBarrio#> .
 
-# Mapping de las observaciones horarias de calidad del aire (P2).
-# Requiere que el CSV tenga las columnas EstacionId y FechaHoraId
-# (se añaden en OpenRefine con openrefine/observaciones-id-operations.json).
-# Las celdas vacías no generan triples: Morph-KGC las ignora por defecto.
+# Mapping de las observaciones horarias de calidad del aire con enlaces Wikidata (HO5).
+# Requiere el CSV exportado desde OpenRefine con EstacionId, FechaHoraId y EstacionWikidataURI.
 
 <#Observacion>
   rml:logicalSource [
-    rml:source "./csv/contaminacion-updated.csv" ;
+    rml:source "./csv/contaminacion-updated-with-links.csv" ;
     rml:referenceFormulation ql:CSV
   ] ;
 
@@ -66,3 +65,23 @@
   rr:predicateObjectMap [ rr:predicate ab:pressure ;      rr:objectMap [ rml:reference "Presion" ;                     rr:datatype xsd:float ] ] ;
   rr:predicateObjectMap [ rr:predicate ab:radiation ;     rr:objectMap [ rml:reference "Radiacion" ;                   rr:datatype xsd:float ] ] ;
   rr:predicateObjectMap [ rr:predicate ab:precipitation ; rr:objectMap [ rml:reference "Precipitacion" ;               rr:datatype xsd:float ] ] .
+
+# ---- Enlace externo (owl:sameAs) de la estación hacia Wikidata (HO5) ----
+<#EstacionLink>
+  rml:logicalSource [
+    rml:source "./csv/contaminacion-updated-with-links.csv" ;
+    rml:referenceFormulation ql:CSV
+  ] ;
+
+  rr:subjectMap [
+    rr:template "http://smartcity.linkeddata.es/valencia-air-quality/resource/MonitoringStation/{EstacionId}" ;
+    rr:termType rr:IRI
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate owl:sameAs ;
+    rr:objectMap [
+      rml:reference "EstacionWikidataURI" ;
+      rr:termType rr:IRI
+    ]
+  ] .
