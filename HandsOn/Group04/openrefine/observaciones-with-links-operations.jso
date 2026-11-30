@@ -1,0 +1,690 @@
+[
+  {
+    "op": "core/recon",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "config": {
+      "mode": "standard-service",
+      "service": "https://wikidata.reconci.link/en/api",
+      "identifierSpace": "http://www.wikidata.org/entity/",
+      "schemaSpace": "http://www.wikidata.org/prop/direct/",
+      "type": {
+        "id": "Q185187",
+        "name": "watermill"
+      },
+      "autoMatch": true,
+      "batchSize": 10,
+      "columnDetails": [],
+      "limit": 0
+    },
+    "description": "Reconcile cells in column Estacion to type Q185187"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Viveros",
+    "judgment": "matched",
+    "match": {
+      "id": "Q5980555",
+      "name": "Los Viveros",
+      "types": [
+        ""
+      ],
+      "score": 50
+    },
+    "shareNewTopics": false,
+    "description": "Match item Los Viveros (Q5980555) for cells containing \"Viveros\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Bulevard Sud",
+                "l": "Bulevard Sud"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Bulevard Sud",
+    "judgment": "matched",
+    "match": {
+      "id": "Q11946192",
+      "name": "Bulevard Sud de València",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item Bulevard Sud de València (Q11946192) for cells containing \"Bulevard Sud\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Conselleria Meteo",
+                "l": "Conselleria Meteo"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Conselleria Meteo",
+    "judgment": "new",
+    "shareNewTopics": true,
+    "description": "Mark to create one single new item for all cells containing \"Conselleria Meteo\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Moli del Sol",
+                "l": "Moli del Sol"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Moli del Sol",
+    "judgment": "matched",
+    "match": {
+      "id": "Q60482603",
+      "name": "Molí del Sol",
+      "types": [
+        "Q185187"
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item Molí del Sol (Q60482603) for cells containing \"Moli del Sol\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Nazaret Meteo",
+                "l": "Nazaret Meteo"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Nazaret Meteo",
+    "judgment": "new",
+    "shareNewTopics": true,
+    "description": "Mark to create one single new item for all cells containing \"Nazaret Meteo\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Pista Silla",
+                "l": "Pista Silla"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Pista Silla",
+    "judgment": "new",
+    "shareNewTopics": true,
+    "description": "Mark to create one single new item for all cells containing \"Pista Silla\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Politecnico",
+                "l": "Politecnico"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Politecnico",
+    "judgment": "matched",
+    "match": {
+      "id": "Q845392",
+      "name": "polytechnic",
+      "types": [
+        ""
+      ],
+      "score": 50
+    },
+    "shareNewTopics": false,
+    "description": "Match item polytechnic (Q845392) for cells containing \"Politecnico\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Puerto llit antic Turia",
+                "l": "Puerto llit antic Turia"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Puerto llit antic Turia",
+    "judgment": "new",
+    "shareNewTopics": true,
+    "description": "Mark to create one single new item for all cells containing \"Puerto llit antic Turia\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Puerto Moll Trans. Ponent",
+                "l": "Puerto Moll Trans. Ponent"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Puerto Moll Trans. Ponent",
+    "judgment": "new",
+    "shareNewTopics": true,
+    "description": "Mark to create one single new item for all cells containing \"Puerto Moll Trans. Ponent\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Valencia Centro",
+                "l": "Valencia Centro"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Valencia Centro",
+    "judgment": "matched",
+    "match": {
+      "id": "Q87721634",
+      "name": "Valencia Serrería I Health Center",
+      "types": [
+        ""
+      ],
+      "score": 30
+    },
+    "shareNewTopics": false,
+    "description": "Match item Valencia Serrería I Health Center (Q87721634) for cells containing \"Valencia Centro\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Valencia Olivereta",
+                "l": "Valencia Olivereta"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Valencia Olivereta",
+    "judgment": "new",
+    "shareNewTopics": true,
+    "description": "Mark to create one single new item for all cells containing \"Valencia Olivereta\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Avda. Francia",
+                "l": "Avda. Francia"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Avda. Francia",
+    "judgment": "matched",
+    "match": {
+      "id": "Q94688021",
+      "name": "Avenida Francia",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item Avenida Francia (Q94688021) for cells containing \"Avda. Francia\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Conselleria Meteo",
+                "l": "Conselleria Meteo"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Conselleria Meteo",
+    "judgment": "matched",
+    "match": {
+      "id": "Q2477285",
+      "name": "Generalitat Valenciana",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item Generalitat Valenciana (Q2477285) for cells containing \"Conselleria Meteo\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Nazaret Meteo",
+                "l": "Nazaret Meteo"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Nazaret Meteo",
+    "judgment": "matched",
+    "match": {
+      "id": "Q11695197",
+      "name": "Nazaret (Valencia)",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item Nazaret (Valencia) (Q11695197) for cells containing \"Nazaret Meteo\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Pista Silla",
+                "l": "Pista Silla"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Pista Silla",
+    "judgment": "matched",
+    "match": {
+      "id": "Q3552853",
+      "name": "Autovía V-31",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item Autovía V-31 (Q3552853) for cells containing \"Pista Silla\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Puerto llit antic Turia",
+                "l": "Puerto llit antic Turia"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Puerto llit antic Turia",
+    "judgment": "matched",
+    "match": {
+      "id": "Q2713406",
+      "name": "Turia Garden",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item Turia Garden (Q2713406) for cells containing \"Puerto llit antic Turia\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Puerto Moll Trans. Ponent",
+                "l": "Puerto Moll Trans. Ponent"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Puerto Moll Trans. Ponent",
+    "judgment": "matched",
+    "match": {
+      "id": "Q2069059",
+      "name": "Port of Valencia",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item Port of Valencia (Q2069059) for cells containing \"Puerto Moll Trans. Ponent\" in column Estacion"
+  },
+  {
+    "op": "core/recon-judge-similar-cells",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Estacion",
+          "expression": "value",
+          "columnName": "Estacion",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Valencia Olivereta",
+                "l": "Valencia Olivereta"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Estacion",
+    "similarValue": "Valencia Olivereta",
+    "judgment": "matched",
+    "match": {
+      "id": "Q3392792",
+      "name": "Olivereta",
+      "types": [
+        ""
+      ],
+      "score": 100
+    },
+    "shareNewTopics": false,
+    "description": "Match item Olivereta (Q3392792) for cells containing \"Valencia Olivereta\" in column Estacion"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Estacion",
+    "expression": "grel:if(cell.recon.match != null, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, \"\")",
+    "onError": "set-to-blank",
+    "newColumnName": "EstacionWikidataURI",
+    "columnInsertIndex": 9,
+    "description": "Create column EstacionWikidataURI at index 9 based on column Estacion using expression grel:if(cell.recon.match != null, \"http://www.wikidata.org/entity/\" + cell.recon.match.id, \"\")"
+  }
+]
